@@ -1,11 +1,51 @@
-<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Commissioner V7.1.2</title><meta name="game-version" content="7.1.2"><style>.signals{border-top:1px solid #203449;margin-top:9px;padding-top:7px}.signal{display:inline-block;border:1px solid #45627c;border-radius:5px;padding:4px 7px;margin:3px;font-size:12px}.positive{color:#65c6a0}.negative{color:#dc8188}
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Commissioner V7.2.0</title><meta name="game-version" content="7.2.0"><style>.signals{border-top:1px solid #203449;margin-top:9px;padding-top:7px}.signal{display:inline-block;border:1px solid #45627c;border-radius:5px;padding:4px 7px;margin:3px;font-size:12px}.positive{color:#65c6a0}.negative{color:#dc8188}
 /* v4.5 media publication */
 .media45{display:grid;gap:12px;padding-bottom:12px;color:#f0f2f5}.media45 *{box-sizing:border-box}.m45-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 1px}.m45-kicker{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;color:#c6a35d}.m45-muted{font-size:12px;color:#a6b8c8}.m45-title{font-size:25px;line-height:1.12;letter-spacing:-.7px;margin:5px 0}.m45-tabs{display:flex;gap:7px;overflow:auto;scrollbar-width:none;padding:2px 0 5px}.m45-tabs button{white-space:nowrap;border:1px solid #304963;border-radius:18px;background:#101e30;color:#c9d7e5;padding:9px 12px;font-size:12px;font-weight:750}.m45-tabs button.active{background:#91c9e8;color:#101e30;border-color:#91c9e8}.m45-card{background:linear-gradient(150deg,#15263a,#101e30);border:1px solid #304963;border-radius:13px;padding:15px}.m45-hero{background:linear-gradient(135deg,#203449,#15263a 75%);border-top:3px solid #c6a35d}.m45-hero h2{font-size:23px;line-height:1.15;margin:10px 0 8px;color:#fff}.m45-card p{line-height:1.55;color:#c9d7e5;margin:7px 0 0;font-size:13px}.m45-sectiontitle{font-size:16px;font-weight:850;margin:4px 0 1px}.m45-story{display:grid;grid-template-columns:36px 1fr;gap:11px;padding:11px 0;border-top:1px solid #203449}.m45-story:first-of-type{border-top:0}.m45-number{font-size:21px;font-weight:900;color:#c6a35d}.m45-story strong{font-size:14px;line-height:1.3;display:block}.m45-story small{display:block;color:#a6b8c8;margin-top:5px;line-height:1.5}.m45-rank{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #203449}.m45-rank:first-of-type{border:0}.m45-rank .pos{font-weight:900;color:#91c9e8;width:22px}.m45-rank .team{flex:1;font-size:13px;font-weight:750}.m45-rank .record{font-size:12px;color:#a6b8c8}.m45-analyst{padding:12px 0;border-top:1px solid #304963}.m45-analyst:first-of-type{border:0}.m45-analyst h3{font-size:14px;margin:5px 0;color:#fff}.m45-analyst small{color:#c6a35d;font-size:10px;letter-spacing:.7px}.m45-analyst p{font-size:12px}.m45-pill{display:inline-block;font-size:10px;border-radius:4px;background:#203449;color:#f0f2f5;padding:4px 7px;margin-top:7px}.m45-previous{font-size:12px;color:#c9d7e5;padding:10px 0;border-top:1px solid #304963;line-height:1.5}.m45-empty{color:#a6b8c8;font-size:13px}.m45-link{border:0;background:none;color:#c6a35d;font-size:12px;font-weight:800;padding:4px 0}.m45-columns{display:grid;gap:12px}@media(min-width:650px){.m45-columns{grid-template-columns:1fr 1fr}}
  .batch602{display:block;width:100%;margin-top:8px;background:transparent;border:1px solid #45627c;color:inherit;min-height:44px} .home610{padding:12px 4px}.home610>small,.article610 small{letter-spacing:.08em;font-size:11px;opacity:.75}.home610>h2{font-size:26px;margin:8px 0}.feature610{background:linear-gradient(110deg,var(--left),var(--right));color:white;border-radius:14px;padding:14px;margin:16px 0}.match610{display:flex;align-items:center;justify-content:space-around;gap:8px}.match610 button{background:#0005;color:white;border:0;display:flex;flex:1;flex-direction:column;align-items:center;gap:6px;min-width:0}.match610 .logo{width:48px;height:48px;object-fit:contain}.match610 b{font-size:24px}.article610{padding:14px 0;border-bottom:1px solid #8884}.article610 summary strong{display:block;margin:5px 0}.article610 summary p{margin:5px 0}.resume610{width:100%;min-height:44px;margin:12px 0} .stat613{display:grid;grid-template-columns:32px 1fr auto;align-items:center;gap:10px;width:100%;text-align:left;margin:4px 0;padding:8px;background:transparent;border:0;border-bottom:1px solid #45627c44;color:inherit}.stat613 img{width:30px;height:30px;object-fit:contain}.stat613 small{display:block;opacity:.75}.insight613 p,.why613{font-size:13px;line-height:1.45}.why613{border-top:1px solid #ffffff44;padding-top:10px}.raceRows613{display:grid;gap:6px;margin-top:8px}.raceRows613>div{padding:8px;border-bottom:1px solid #45627c44;font-variant-numeric:tabular-nums}.health615{display:grid;grid-template-columns:32px 1fr 66px;gap:8px;align-items:center;margin:9px 0}.health615 div{height:8px;background:#7d9ab433;border-radius:8px;overflow:hidden}.health615 i{display:block;height:100%;background:#7d9ab4;border-radius:8px}.health615 b{text-align:right;font-size:12px}.race611 small{display:block;margin-top:4px}/* Sunday Live polish: equal name slots and readable accents */
 .club6520>b{height:36px;min-height:36px;line-height:17px;max-width:100%;overflow-wrap:normal;text-wrap:balance}
 .club6520{gap:3px;padding-top:3px;padding-bottom:5px;border-bottom-color:color-mix(in srgb,var(--club) 65%,#c9d7e5)}
 .live6520{gap:7px}.block6520{padding:6px 0}.stat6520{padding:4px 0}
-.eraHead6619{display:flex;align-items:center;gap:8px;border-left:3px solid var(--eraTeam);padding-left:8px}.eraHead6619 .logo{width:28px;height:28px}.eraTimeline6619{display:flex;gap:3px;margin:12px 0;overflow-x:auto}.eraTimeline6619>div{border-top:6px solid;min-width:42px;padding-top:4px}.eraTimeline6619 small{font-size:10px;white-space:nowrap}.eraCard6619{border-left:3px solid var(--eraColor);padding:8px 10px;margin:7px 0;background:#ffffff06;border-radius:6px}.eraCard6619 summary{cursor:pointer}.eraCard6619 summary span{display:inline-grid;gap:3px;vertical-align:middle}.eraCard6619 b{color:var(--eraColor)}.eraCard6619 p{font-size:12px}</style><style>
+.eraHead6619{display:flex;align-items:center;gap:8px;border-left:3px solid var(--eraTeam);padding-left:8px}.eraHead6619 .logo{width:28px;height:28px}.eraTimeline6619{display:flex;gap:3px;margin:12px 0;overflow-x:auto}.eraTimeline6619>div{border-top:6px solid;min-width:42px;padding-top:4px}.eraTimeline6619 small{font-size:10px;white-space:nowrap}.eraCard6619{border-left:3px solid var(--eraColor);padding:8px 10px;margin:7px 0;background:#ffffff06;border-radius:6px}.eraCard6619 summary{cursor:pointer}.eraCard6619 summary span{display:inline-grid;gap:3px;vertical-align:middle}.eraCard6619 b{color:var(--eraColor)}.eraCard6619 p{font-size:12px}.sb713{padding:11px 0;border-top:1px solid #30465a}
+.sb713>div{display:flex;justify-content:space-between;font-size:12px;color:#acbfd1;font-weight:600;margin-bottom:4px;letter-spacing:.025em}
+section.sb713>button{display:grid;grid-template-columns:26px minmax(0,1fr) auto;align-items:center;text-align:left;gap:8px;width:100%;background:transparent;color:#bccddd;border:0;padding:6px 0;margin:0;min-height:40px;font-size:14px;line-height:1.3;font-weight:500;box-shadow:none;white-space:normal}
+section.sb713>button:first-of-type{color:#f4f7fb;font-weight:750}
+.sb713 button:first-of-type b{color:#f2ca70}
+.sb713 button b{font-size:18px;font-variant-numeric:tabular-nums}
+.sb713 button small{color:#a8bbce;font-size:12px;font-weight:400;white-space:nowrap}
+.sb713 button img.logo{width:26px;height:26px;object-fit:contain;vertical-align:middle}
+.switch21[aria-label="Standings view"]{grid-template-columns:.75fr 1.25fr 1.15fr .78fr 1.12fr!important}
+@media(max-width:395px){body .switch21[aria-label="Standings view"]>button{font-size:11px!important}}
+.sos714,.sheet714{font-size:14px;line-height:1.45;color:#e3ebf4;font-variant-numeric:tabular-nums;text-align:left}
+.sos714 h3{margin:14px 0 3px}.sos714 small,.sheet714 small{font-size:12px;color:#a6bbce;display:block;line-height:1.5}
+.sos714 details,.sched714,.vs714 details{margin:0;padding:0;border:0;border-bottom:1px solid #23384c;background:none;border-radius:0}
+.sos714 summary,.sched714 summary,.vs714 details summary{cursor:pointer;color:#99d6f4;padding:12px 0;font-size:14px;font-weight:650}
+.vs714>summary{list-style:none;cursor:pointer}.vs714>summary small{color:#99d6f4;text-decoration:underline;text-underline-offset:3px}
+.sos714 .grid714{display:grid;grid-template-columns:1.5fr 1fr 1.17fr .82fr .88fr .92fr;align-items:center;text-align:center;min-height:45px;padding:0;color:#d9e6f2;font-weight:550;font-size:13px;list-style:none}
+.grid714::-webkit-details-marker,.vs714>summary::-webkit-details-marker{display:none}
+.sos714 .grid714>:first-child{display:flex;align-items:center;gap:3px;color:#99d6f4;font-size:12px;font-weight:750}
+.sos714 .grid714 img.logo{width:21px;height:21px;object-fit:contain;margin:0}
+.sos714 .grid714 button{padding:0!important;margin:0!important;background:none!important;color:#a9bed0!important;font-size:11px!important;border:none!important;min-width:0;width:100%;height:44px;white-space:nowrap;box-shadow:none!important}
+.sos714 .grid714 button[aria-pressed=true]{color:#9edffe!important;text-decoration:underline;text-underline-offset:5px}
+.sheet714{padding:10px 0}.sheet714 p{font-size:13px;color:#b6c8d8;line-height:1.5;margin:6px 0}
+.metrics714,.rot714>div,.line714{display:grid;align-items:center;text-align:center;grid-template-columns:repeat(4,1fr);font-size:12px;color:#abc0d2;padding:8px 0}
+.metrics714{margin:12px 0;background:#13263a;border-radius:9px}.metrics714 b{display:block;font-size:17px;color:#f1f6ff}
+.rot714>div{grid-template-columns:repeat(3,1fr);text-align:left}.rot714 b,.line714 span:nth-child(2){color:#e5f1fa;text-align:left}
+.line714{grid-template-columns:10% 43% 20% 27%;border-bottom:1px solid #24354a;font-size:13px}.line714 span:last-child{text-align:right}.easy714{color:#6cd9b3}.hard714{color:#f49093}
+#main .desk72 .env720{border-bottom:1px solid var(--hair23);padding:12px 0 16px;margin-bottom:16px;font-variant-numeric:tabular-nums}
+#main .env720 h3{margin:6px 0;font-size:22px}
+#main .env720 p{color:#bacbdc;font-size:14px;line-height:1.5;margin:8px 0}
+#main .env720 small{display:block;color:#a8bdcf;font-size:12px;line-height:1.5}
+#main .env720>small:first-child{color:var(--ice21);font-weight:750;letter-spacing:.07em}
+#main .env720 label{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:14px;margin:12px 0 3px}
+#main .env720 select{width:100%;min-height:44px;font-size:16px;background:#14283b;color:#edf7ff;border:1px solid #35526a;border-radius:9px;padding:6px}
+#main .env720 label select{max-width:49%}
+#main .env720 button{width:100%;color:var(--ice21)!important;background:#173048!important;border:1px solid #31516b!important;border-radius:9px;padding:9px 4px!important;min-height:44px;margin:5px 0;font-size:14px}
+#main .env720 button:disabled{opacity:.46}
+#main .env720 .actions720{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#main .env720 .actions720 button:last-child{color:#ffa5a3!important}
+.review720>div{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:4px;text-align:right;font-size:13px;border-bottom:1px solid #23374b;padding:9px 0}
+.review720>div>span{text-align:left}.review720>div:first-child{color:#a7bed3;font-size:12px}.review720{margin:6px 0}
+</style><style>
 .upnext315,.finale315{border:1px solid #45627c;border-radius:12px;padding:15px;background:linear-gradient(140deg,#203449,#101e30);margin:14px 0}.eyebrow315{font-size:11px;letter-spacing:1.4px;color:#91c9e8;font-weight:800}.versus315{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);align-items:center;gap:8px;margin:14px 0}.versus315>div{display:flex;flex-direction:column;gap:4px;min-width:0}.versus315>div:last-child{text-align:right;align-items:flex-end}.versus315 strong{font-size:23px;color:#fff}.versus315 small{color:#a6b8c8}.versus315>span{color:#a6b8c8;font-size:11px}.score315{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#101e30;border-radius:8px;color:#91c9e8;font-size:11px;font-weight:800;letter-spacing:.5px}.score315 strong{font-size:29px;color:#fff}.score315 small{font-size:12px;color:#a6b8c8}.teamstates315{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:9px;margin-top:14px;border-top:1px solid #304963;padding-top:12px}.teamstate315{background:#101e30;border:1px solid #304963;border-radius:9px;padding:10px}.identity-line315{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}.state315{margin-top:7px;border-radius:5px;padding:6px 8px;font-size:12px;border-left:3px solid #c6a35d;background:#203449;color:#e6d2aa}.state315.good315{border-color:#65c6a0;background:#154b3c;color:#b5e4d1}.state315.bad315{border-color:#dc8188;background:#442b38;color:#f3c5c8}.state315.major315{font-weight:800;padding:9px}.quiet315{display:block;margin-top:8px;color:#a6b8c8}.teamstate315 details{margin-top:8px;font-size:12px}.identity-grid315{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px}.identity-tile315{background:#15263a;border:1px solid #304963;border-radius:9px;padding:10px}.identity-name315{font-weight:800;color:#c9d7e5;margin:8px 0 3px}.identity-tile315 small{color:#a6b8c8}.finale315 h2{margin:8px 0}.finalresult315 article{margin-top:10px}.finalcall315{border-top:1px solid #304963;margin-top:12px;padding-top:12px;color:#c9d7e5;font-weight:600}
 </style><style>body{background:#0b1524;color:#f0f2f5;font:15px system-ui;margin:0}header,main{max-width:1100px;margin:auto;padding:20px}header{border-bottom:1px solid #203449}h1,h2,h3{color:#fff}h1{letter-spacing:2px}button,select,input{background:#203449;color:white;border:1px solid #304963;border-radius:6px;padding:10px;margin:4px;cursor:pointer}button:hover{background:#304963}button:disabled{opacity:.4}section{background:#101e30;border:1px solid #203449;border-radius:10px;padding:16px;margin:12px 0}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #203449}small,p{color:#a6b8c8}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}.scroll{overflow:auto}strong{color:#c6a35d}nav{display:flex;flex-wrap:wrap}#advance{background:#304963;font-weight:bold}</style><style>.logo{width:36px;height:36px;object-fit:contain;flex-shrink:0}.identity{display:inline-flex;align-items:center;gap:7px;border-left:3px solid var(--team);padding-left:6px}.match{display:flex;align-items:center;justify-content:space-between;gap:8px}.win{color:#65c6a0}.muted{opacity:.7}article{background:#101e30;border-left:4px solid var(--team,#45627c);padding:12px;margin:10px 0;border-radius:8px}article h3{margin:10px 0 4px}article p{margin:5px 0}.tabs{display:flex;position:sticky;top:0;background:#0b1524;z-index:1}.active{background:#304963}.reveal{padding:12px;background:#203449;border-radius:8px}button{min-height:44px}td,th{font-size:14px}@media(max-width:500px){header,main{padding:10px}h1{font-size:24px}td,th{padding:5px;font-size:12px}.logo{width:27px;height:27px}}</style><style>.bracket{display:grid;grid-template-columns:repeat(3,minmax(215px,1fr));gap:12px;overflow-x:auto}.bracket article{margin:12px 0}.bracket .match{flex-wrap:wrap}.bracket h4{color:#c6a35d}</style><style>header{padding-bottom:8px}h1{margin:5px 0;font-size:26px}#status{color:#a6b8c8;font-size:13px}nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:8px}nav button{margin:0;padding:7px 2px;font-size:12px}nav button.active{background:#304963;border-color:#91c9e8}#advance{width:100%;margin:10px 0 2px}main{padding-top:8px}section{padding:14px}section h2{font-size:18px;margin:0 0 12px}article h3{font-size:16px}details.panel{background:#101e30;border:1px solid #203449;border-radius:10px;margin:10px 0;padding:13px}details.panel>summary{font-weight:650;cursor:pointer;color:#f0f2f5}details.panel>section{border:0;padding:0;margin-bottom:0}details.panel>section>h2{display:none}.toolbar{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}.toolbar button{flex:1;margin:0}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}select{max-width:100%} .pageintro{font-size:13px;margin:4px 0 12px} .hero{border-color:#45627c;background:#203449} @media(max-width:500px){header,main{padding:10px}section{padding:12px}nav button{font-size:11px} .identity{gap:4px}}</style><style>
 :root{color-scheme:dark;--ink:#f0f2f5;--muted:#a6b8c8;--accent:#91c9e8;--line:#304963}body{line-height:1.48}header{background:linear-gradient(180deg,#15263a,#0b1524);border-bottom:1px solid var(--line)}header>small{letter-spacing:.16em;text-transform:uppercase;font-size:10px;color:#a6b8c8}h1{letter-spacing:.065em;font-weight:850}#status{margin-top:3px}nav{gap:6px}nav button{min-height:40px;border-radius:9px;background:#15263a;color:#c9d7e5}nav button.active{background:#304963;color:white;box-shadow:inset 0 -3px #91c9e8}#advance{background:#45627c;min-height:46px;font-size:15px;box-shadow:0 5px 18px #0004}main{max-width:1000px}main>section{margin:12px 0;border-radius:12px;background:#101e30;border:1px solid #203449}main>section h2{font-size:17px;letter-spacing:.01em;color:#f0f2f5}main>section:first-of-type{border-color:#45627c}article{border-radius:10px}article h3{line-height:1.3}small,.pageintro{color:var(--muted)}.pageintro{margin:9px 2px 14px}table{font-variant-numeric:tabular-nums}th{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#a6b8c8}td{font-size:13px}td,th{padding:9px 7px}.scroll{overflow-x:auto}details.panel{border-color:#304963;background:#15263a}details.panel>summary{padding:3px 0} .ux-eyebrow{font-size:10px;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:#91c9e8;margin-bottom:5px}.ux-subtle{font-size:12px;color:#a6b8c8}.ux-highlight{border-color:#45627c!important;background:linear-gradient(150deg,#203449,#15263a)!important}.ux-muted{opacity:.89}.ux-pill{display:inline-block;border:1px solid #45627c;border-radius:20px;padding:3px 8px;margin:3px;font-size:11px;color:#f0f2f5}.ux-compact>article:nth-of-type(n+5){display:none}.ux-compact.ux-expanded>article{display:block}.ux-more{width:100%;margin-top:8px}.ux-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.ux-toolbar h2{margin:0!important}@media(max-width:500px){header,main{padding:11px}main>section{margin:9px 0;padding:12px}nav{grid-template-columns:repeat(4,minmax(0,1fr))}nav button{font-size:11px;min-height:42px}table{min-width:460px}#advance{position:relative}}
@@ -4592,7 +4632,7 @@ function playoffPath6718(g,final,prior,ids){
 }
 
 function broadcastHTML6713(g,final){const prior=prior552(g),visible=final?[...prior,g]:prior,ids=venue679(g)===1?[g.b,g.a]:[g.a,g.b],v=venue679(g),roles=v===0?['NEUTRAL SITE','NEUTRAL SITE']:v===null?['','']:['AWAY','HOME'],reg=prior.filter(x=>!x.post),after=visible.filter(x=>!x.post),beforeOdds=!g.post?cached571(reg):{},afterOdds=!g.post&&final?cached571(after):beforeOdds,oldStatus=!g.post&&final?guarantees6327(snapshot6326(reg)):{},status=!g.post&&final?guarantees6327(snapshot6326(after)):{},race=qualification6718(g,final,prior),clinches=race.some(x=>!x.eliminated),r=rivalryContext6642(g,prior,final),[theme,label]=broadcastTheme6713(g,final,prior,r,clinches),f=football6516(visible),clubs=ids.map((id,i)=>{let h=head6523(g,id,visible,final,f).replace('class="club6520"','class="club6520 broadcast679 '+(final?(g.w===id?'victor679':'defeated679'):'')+'"').replace(/(<div class="club6520[^>]*>)/,'$1'+(roles[i]?'<small class="venue679">'+roles[i]+'</small>':''));return h.replace(/<\/div>$/,(!final?form679(id,prior):!g.post?oddsTrack6713(beforeOdds[id],afterOdds[id],status[id]):'')+'</div>')});
-let tape='';if(!final){const rr=liveStats6520(prior),a=rr[ids[0]],b=rr[ids[1]],fmt=(r,k)=>r.n?(k==='pd'?(r.pd>0?'+':'')+r.pd+' · #'+r.pr:'#'+r[k]):'—';tape='<div class="section6525">TALE OF THE TAPE</div>'+[['or','Scoring offense'],['dr','Scoring defense'],['pd','Point differential']].map(([k,l])=>compare6523(fmt(a,k),fmt(b,k),l,!a.n||!b.n||a[k]===b[k]?-1:(k==='pd'?a[k]>b[k]:a[k]<b[k])?0:1,ids)).join('');if(!g.post)tape+=compare6523(...ids.map(id=>Number.isFinite(beforeOdds[id])?beforeOdds[id].toFixed(1)+'%':'—'),'Playoff odds',-1,ids);if(!g.post&&v!==null&&v!==0&&ids.some((id,i)=>venueMeaning6713(id,roles[i],prior)))tape+=compare6523(...ids.map((id,i)=>{const r=venueRecord679(id,roles[i],prior);return r.n?r.w+'–'+(r.n-r.w):'—'}),'Venue record',-1,ids)}
+let tape='';if(!final){const rr=liveStats6520(prior),a=rr[ids[0]],b=rr[ids[1]],fmt=(r,k)=>r.n?(k==='pd'?(r.pd>0?'+':'')+r.pd+' · #'+r.pr:'#'+r[k]):'—';tape='<div class="section6525">TALE OF THE TAPE</div>'+[['or','Scoring offense'],['dr','Scoring defense'],['pd','Point differential']].map(([k,l])=>compare6523(fmt(a,k),fmt(b,k),l,!a.n||!b.n||a[k]===b[k]?-1:(k==='pd'?a[k]>b[k]:a[k]<b[k])?0:1,ids)).join('');tape+=tape714(ids,prior);if(!g.post)tape+=compare6523(...ids.map(id=>Number.isFinite(beforeOdds[id])?beforeOdds[id].toFixed(1)+'%':'—'),'Playoff odds',-1,ids);if(!g.post&&v!==null&&v!==0&&ids.some((id,i)=>venueMeaning6713(id,roles[i],prior)))tape+=compare6523(...ids.map((id,i)=>{const r=venueRecord679(id,roles[i],prior);return r.n?r.w+'–'+(r.n-r.w):'—'}),'Venue record',-1,ids)}
 const p=probability630(g,prior),left=ids[0]===g.a?p:100-p,forecast=!final?'<div class="forecast630"><small>WIN PROBABILITY</small><div class="forecastline630"><b>'+left+'%</b><span>Estimated</span><b>'+(100-left)+'%</b></div><div class="forecastbar630"><i style="flex:'+left+';background:#'+colors[ids[0]]+'"></i><i style="flex:'+(100-left)+';background:#'+colors[ids[1]]+'"></i></div></div>':(theme==='ice'||theme==='revenge'&&(g.w===g.a?p:100-p)<=25)?'<div class="upset6713">AGAINST THE ODDS · '+esc(nm(g.w))+' entered at '+(g.w===g.a?p:100-p)+'%</div>':'';
 const events=final?[...ids.map(id=>dismissal6712(g,id)).filter(Boolean).map(dismissalCard6712),...developmentEvents6713(g,prior),...coachEvents6641().filter(x=>x.season===(g.season??s.season)&&x.week===g.week&&ids.includes(x.id)).map(x=>'<div class="story6713"><small>COACHING MILESTONE</small><b>'+esc(x.title)+'</b><p>'+esc(x.body)+'</p></div>')]:[],rival=theme==='rival'||theme==='revenge'||r.notes.some(x=>x.score>=110)?rivalry6520(g,prior,final):'',story=story6713(g,final,prior,r,theme),post=g.post?postseason614(g,playoffPath6718(g,final,prior,ids)):'',stakes=final?(!rival?divisionStakes679(g,prior,final):''):stakesHTML6732(g,prior,ids),defining=g.post||theme!=='standard'?definingLive6648(ids,visible):'',detail=final?scoringBreakdown669(g):'';return '<article data-view614="'+(g.post?'playoffs':'regular')+'" class="live6520 final6523 authoritative6526 broadcast6713 theme-'+theme+(g.post?' playoff6719':'')+(final?' revealed6713':'')+'"><div class="top614"><div class="eyebrow315">'+(label?esc(label)+' · ':'')+(final?(g.ot&&label!=='OVERTIME THRILLER'?'FINAL · OT':'FINAL'):'UP NEXT')+'</div>'+preset614(g)+'</div>'+pair6520(...clubs)+events.join('')+qualificationHTML6718(race)+seedMovementsHTML6728(g,final,prior)+forecast+(g.post?story+post:post)+(final?(g.post?'':story)+stakes+rival+leadership6713(g,ids,prior,final):stakes+rival+(g.post?'':story)+fold614(g,'tape',tape?'<details class="tape614"><summary>Tale of the Tape</summary>'+tape.replace('<div class="section6525">TALE OF THE TAPE</div>','')+'</details>':'')+leadership6713(g,ids,prior,final))+fold614(g,'score',detail)+fold614(g,'history',defining)+'</article>'}
 liveCard6526=function(g,final){const ids=venue679(g)===1?[g.b,g.a]:[g.a,g.b];return linkLive6522(broadcastHTML6713(g,final),ids,'.club6520')};
@@ -5281,17 +5321,16 @@ function venue6735(g){
  if(!g.post&&y===s.season&&s.structuredSchedule6638?.season===y&&s.structuredSchedule6638?.version===1&&s.schedule[g.week-1]?.some(p=>p[0]===g.a&&p[1]===g.b))return 1;
  return null;
 }
-function credentials6735(games){
+function credentials6735(games){const schedule714=data714(games);
  const gs=games.filter(g=>!g.post).slice().sort((a,b)=>a.week-b.week),rows=s.teams.map(t=>{const own=gs.filter(g=>[g.a,g.b].includes(t.id)),w=own.filter(g=>g.w===t.id).length,n=own.length;return {id:t.id,t,own,w,l:n-w,n,rate:n?w/n:null}}),by=new Map(rows.map(r=>[r.id,r]));
  const avg=a=>a.length?a.reduce((n,x)=>n+x,0)/a.length:null;
  return rows.map(r=>{
-  const opponent=g=>by.get(g.a===r.id?g.b:g.a),oppRate=g=>{const o=opponent(g);return o.n>=3?(o.w-Number(g.w===o.id))/(o.n-1):null};
+  const opponent=g=>by.get(g.a===r.id?g.b:g.a),oppRate=g=>{const o=opponent(g);return (()=>{const a=o.own.filter(x=>x.a!==r.id&&x.b!==r.id);return a.length>=2?a.filter(x=>x.w===o.id).length/a.length:null})()};
   const samples=r.own.map(oppRate).filter(Number.isFinite),quality=r.own.filter(g=>oppRate(g)>.5),qW=quality.filter(g=>g.w===r.id).length,close=r.own.filter(g=>Number.isFinite(g.ws)&&Number.isFinite(g.ls)&&Math.abs(g.ws-g.ls)<=8),closeW=close.filter(g=>g.w===r.id).length;
   const home=r.own.filter(g=>venue6735(g)===(g.a===r.id?1:-1)),away=r.own.filter(g=>venue6735(g)===(g.a===r.id?-1:1)),hw=home.filter(g=>g.w===r.id).length,aw=away.filter(g=>g.w===r.id).length;
-  const remaining=[];let left=0;
-  for(const [i,round] of (s.schedule||[]).entries())for(const pair of round){const [a,b]=pair;if(a!==r.id&&b!==r.id||r.own.some(g=>g.week===i+1&&[g.a,g.b].includes(a)&&[g.a,g.b].includes(b)))continue;left++;const o=by.get(a===r.id?b:a);if(o?.n>=2)remaining.push(o.rate);}
+  const {played,remaining,left}=schedule714[r.id];
   const scores=r.own.filter(g=>Number.isFinite(g.ws)&&Number.isFinite(g.ls)),pf=scores.length&&scores.length===r.n?scores.reduce((n,g)=>n+(g.w===r.id?g.ws:g.ls),0):null,pa=pf===null?null:scores.reduce((n,g)=>n+(g.w===r.id?g.ls:g.ws),0);
-  return {...r,played:avg(samples),playedN:samples.length,remaining:avg(remaining),remainingN:remaining.length,left,qW,qN:quality.length,closeW,closeN:close.length,homeN:home.length,awayN:away.length,hw,aw,pf,pa,pd:pf===null?null:pf-pa};
+  return {...r,played,playedN:r.n,remaining,remainingN:left,left,qW,qN:quality.length,closeW,closeN:close.length,homeN:home.length,awayN:away.length,hw,aw,pf,pa,pd:pf===null?null:pf-pa};
  });
 }
 const credPercent6735=x=>Number.isFinite(x)?Math.round(100*x)+'%':'—',credRecord6735=(w,n)=>n?w+'–'+(n-w):'—',credPD6735=x=>Number.isFinite(x)?(x>0?'+':'')+x:'—';
@@ -5301,10 +5340,10 @@ function credRank6735(rows){const val=r=>({record:r.rate,quality:r.qN?r.qW/r.qN:
 function credentialStories6735(rows){
  const out=[],add=(r,title,body,score)=>out.push({r,title,body,score});
  for(const r of rows){if(r.n<5)continue;const p=r.rate,quality=r.qN>=3?r.qW/r.qN:null;
-  if(p>=.5&&r.qN>=3&&quality>=.75&&r.playedN>=r.n*.75&&r.played>=.47)add(r,'A record that stands up to scrutiny',credRecord6735(r.qW,r.qN)+' against winning opponents; '+credPercent6735(r.played)+' opponent win rate excluding the games against them.',100+r.qN*2+quality*15);
+  if(p>=.5&&r.qN>=3&&quality>=.75&&r.playedN>=r.n*.75&&r.played>=.47)add(r,'A record that stands up to scrutiny',credRecord6735(r.qW,r.qN)+' against winning opponents; '+credPercent6735(r.played)+' played SOS.',100+r.qN*2+quality*15);
   if(p>=.625&&r.qN>=3&&quality<=.34)add(r,'The record is stronger than the résumé',r.w+'–'+r.l+' overall, but '+credRecord6735(r.qW,r.qN)+' against opponents with winning records.',105+r.qN);
   if(p>=.5&&r.homeN>=3&&r.awayN>=3&&r.homeN+r.awayN>=r.n*.8&&Math.abs(r.hw/r.homeN-r.aw/r.awayN)>=.55)add(r,(r.hw/r.homeN>r.aw/r.awayN?'Home success has not traveled':'More convincing on the road'),credRecord6735(r.hw,r.homeN)+' home versus '+credRecord6735(r.aw,r.awayN)+' away in recorded venues.',112+Math.abs(r.hw/r.homeN-r.aw/r.awayN)*10);
-  if(p>=.5&&r.playedN>=r.n*.75&&r.left>=3&&r.remainingN>=r.left*.75&&Number.isFinite(r.played)&&Number.isFinite(r.remaining)&&Math.abs(r.remaining-r.played)>=.13)add(r,r.remaining>r.played?'The road ahead gets tougher':'An opening in the schedule',credPercent6735(r.played)+' opponent winning rate so far versus '+credPercent6735(r.remaining)+' among remaining opponents, based on current records.',100+Math.abs(r.remaining-r.played)*50);
+  if(p>=.5&&r.playedN>=r.n*.75&&r.left>=3&&r.remainingN>=r.left*.75&&Number.isFinite(r.played)&&Number.isFinite(r.remaining)&&Math.abs(r.remaining-r.played)>=.13)add(r,r.remaining>r.played?'The road ahead gets tougher':'An opening in the schedule',credPercent6735(r.played)+' played SOS versus '+credPercent6735(r.remaining)+' remaining SOS.',100+Math.abs(r.remaining-r.played)*50);
   if(p>=.6&&r.closeN>=4&&r.closeW/r.closeN>=.8&&Number.isFinite(r.pd)&&r.pd/r.n<=4)add(r,'Winning the close ones',credRecord6735(r.closeW,r.closeN)+' in one-score games and '+credPD6735(r.pd)+' overall point differential. Close-game success is carrying more of the results.',103+r.closeN);
  }
  const used=new Set();return out.sort((a,b)=>b.score-a.score||a.r.id-b.r.id).filter(x=>{if(used.has(x.r.id))return false;used.add(x.r.id);return true}).slice(0,2);
@@ -5319,7 +5358,7 @@ function credCompare6735(rows){
 function credentialsDesk6735(rows){
  const rank=credRank6735(rows),stories=credentialStories6735(rows),select=(k,opts,v)=>'<select aria-label="'+k+'" onchange="credSet6735(\''+k+'\',this.value)">'+opts.map(([key,label])=>'<option value="'+key+'"'+(key===v?' selected':'')+'>'+label+'</option>').join('')+'</select>';
  const tableRow=r=>'<details class="credRow6735"><summary><button onclick="event.preventDefault();event.stopPropagation();openTeam51('+r.id+')" aria-label="'+esc(nm(r.id))+'">'+logo(r.t)+'<b>'+esc(ab6310(r.t))+'</b></button><span>'+r.w+'–'+r.l+'</span><span>'+credRecord6735(r.qW,r.qN)+'</span><span>'+credPercent6735(r.played)+'</span><b style="color:'+tone6634(r.pd)+'">'+credPD6735(r.pd)+'</b></summary><div class="credExtra6735"><span>Remaining SOS <b>'+credPercent6735(r.remaining)+'</b></span><span>One-score <b>'+credRecord6735(r.closeW,r.closeN)+'</b></span><span>Home <b>'+credRecord6735(r.hw,r.homeN)+'</b></span><span>Away <b>'+credRecord6735(r.aw,r.awayN)+'</b></span></div><small>Opponent coverage '+r.playedN+'/'+r.n+' · remaining '+r.remainingN+'/'+r.left+' · venue '+(r.homeN+r.awayN)+'/'+r.n+'</small><div><button onclick="credSet6735(\'a\','+r.id+')">Compare left</button> <button onclick="credSet6735(\'b\','+r.id+')">Compare right</button></div></details>';
- return sec('Competitive résumé',stories.map(x=>'<article class="credStory6735" style="--club:#'+colors[x.r.id]+'">'+club6634(x.r.id,'<b>'+esc(nm(x.r.id))+'</b><small>'+x.r.w+'–'+x.r.l+'</small>')+'<h3>'+esc(x.title)+'</h3><p>'+esc(x.body)+'</p></article>').join('')+'<div class="credSelectors6735">'+select('sort',[['record','Record'],['quality','Vs. winning teams'],['sos','Schedule difficulty'],['remaining','Remaining schedule'],['margin','Margin/game'],['close','Close games'],['home','Home record'],['away','Away record']],credSort6735)+select('filter',[['all','All franchises'],['winning','.500 or better'],['afc','AFC'],['nfc','NFC']],credFilter6735)+'</div><div class="credRow6735 credHeader6735"><summary><span>Team</span><span>W–L</span><span>vs &gt;.500</span><span>SOS</span><span>PD</span></summary></div>'+rank.slice(0,credAll6735?rank.length:8).map(tableRow).join('')+(rank.length>8?'<button onclick="credSet6735(\'all\',0)">'+(credAll6735?'Show fewer':'Explore all '+rank.length+' franchises')+'</button>':'')+'<details><summary>How to read these numbers</summary><p>Played SOS uses opponent records after excluding the game being assessed, with at least two other games; remaining SOS uses current records of scheduled opponents with at least two results. Missing samples are not counted. One-score means 8 points or fewer. Unknown and neutral venues are excluded; coverage appears in each expanded row.</p></details>');
+ return sec('Competitive résumé',stories.map(x=>'<article class="credStory6735" style="--club:#'+colors[x.r.id]+'">'+club6634(x.r.id,'<b>'+esc(nm(x.r.id))+'</b><small>'+x.r.w+'–'+x.r.l+'</small>')+'<h3>'+esc(x.title)+'</h3><p>'+esc(x.body)+'</p></article>').join('')+'<div class="credSelectors6735">'+select('sort',[['record','Record'],['quality','Vs. winning teams'],['sos','Schedule difficulty'],['remaining','Remaining schedule'],['margin','Margin/game'],['close','Close games'],['home','Home record'],['away','Away record']],credSort6735)+select('filter',[['all','All franchises'],['winning','.500 or better'],['afc','AFC'],['nfc','NFC']],credFilter6735)+'</div><div class="credRow6735 credHeader6735"><summary><span>Team</span><span>W–L</span><span>vs &gt;.500</span><span>SOS</span><span>PD</span></summary></div>'+rank.slice(0,credAll6735?rank.length:8).map(tableRow).join('')+(rank.length>8?'<button onclick="credSet6735(\'all\',0)">'+(credAll6735?'Show fewer':'Explore all '+rank.length+' franchises')+'</button>':'')+'<details><summary>How to read these numbers</summary><p>SOS blends prior and current win rates until Week 8. Current records exclude all head-to-head games. Winning opponents need two other games. One-score means 8 points or fewer. Unknown and neutral venues are excluded; coverage appears in each expanded row.</p></details>');
 }
 function scatterPoints6735(games,period){
  return s.teams.map(t=>{if(period==='prior'){const h=history635(t,s.season).at(-1),z=h?.season===s.season-1?(h.scoring||h.scored):null;return z?.n&&Number.isFinite(z.pf)&&Number.isFinite(z.pa)?{t,x:z.pf/z.n,y:z.pa/z.n,n:z.n}:null;}let own=games.filter(g=>!g.post&&[g.a,g.b].includes(t.id)).sort((a,b)=>a.week-b.week);if(period==='recent')own=own.slice(-4);if(own.length<4||!own.every(g=>Number.isFinite(g.ws)&&Number.isFinite(g.ls)))return null;return {t,x:own.reduce((n,g)=>n+(g.w===t.id?g.ws:g.ls),0)/own.length,y:own.reduce((n,g)=>n+(g.w===t.id?g.ls:g.ws),0)/own.length,n:own.length};}).filter(Boolean);
@@ -5561,7 +5600,7 @@ function rosterView71(t){
 }
 
 function engineBoundary700(state=s){
- const e=engine700(state),year=state.season;if(e.lastSeason===year)return;trialBoundary24(e,year);
+ const e=engine700(state),year=state.season;if(e.lastSeason===year)return;trialBoundary24(e,year);boundary720(e,year);
  if(e.next){const previous={...e.settings},next={...e.next};e.settings=next;if(Object.keys(engine700Defaults).some(k=>previous[k]!==next[k]))e.changes.push({season:year,previous,settings:{...next},...(e.intent20?.effective===year&&next[e.intent20.key]===e.intent20.value?{intent:{...e.intent20}}:{})});e.next=null;delete e.intent20;}
  const initial=e.lastSeason===null;
  for(const t of state.teams){const cid=state.career620?.active?.[t.id];if(cid!=null)coach660(football660(state),cid);updateCoach20(e,state,t.id,year);let u=e.clubs[t.id];
@@ -5690,18 +5729,126 @@ function execution20(e,state,id,opponent,post){
  const key=state.season+':'+state.week+':'+state.phase+':'+id+':'+opponent;
  const volatility={'Precision passer':.72,'Playmaker':1.18,'Aggressive passer':1.28,'Mobile quarterback':1.04}[qb.style]||1;
  const steadiness=engineClamp700(1-.18*dna63(e,qb).consistency,.65,1.35);
- const qbForm=1.3*engineClamp700(engineNoise700(e,key+':qb:'+qb.id)*.026*volatility*steadiness,-.065,.065)*e.settings.quarterback;
- const aptitude=c?(.45*(c.judgment||0)+.35*Math.max(...c.expertise)+.20*engineNoise700(e,key+':coach:'+cid)):0;
- const adjust=c?engineClamp700(.027*aptitude+.026*engineNoise700(e,key+':adjust:'+cid),-.07,.07)*e.settings.coaching:0;
+ const env=mode720(e.environment720?.active),coachSwing=env[7]??1;
+ const qbForm=(env[6]??1)*1.3*engineClamp700(engineNoise700(e,key+':qb:'+qb.id)*.026*volatility*steadiness,-.065,.065)*e.settings.quarterback;
+ const aptitude=c?(.45*(c.judgment||0)+.35*Math.max(...c.expertise)+.20*coachSwing*engineNoise700(e,key+':coach:'+cid)):0;
+ const adjust=c?engineClamp700(.027*aptitude+.026*coachSwing*engineNoise700(e,key+':adjust:'+cid),-.07,.07)*e.settings.coaching:0;
  return {qb:qb.id,coach:cid,qbForm,adjust};
 }
 const legacySim700=simulate6510;
+const controls720=[
+ ['Unit variability',[0,.0465,.062,.0775],['Classic','Moderate','High','Very high'],'Offense and defense can independently have good or bad games.'],
+ ['Game-day luck',[0,.016,.032,.048],['Classic','Light','Elevated','High'],'Adds a fresh swing for each team every game, independent of talent.'],
+ ['Results carryover',[0,1],['Standard','Reduced'],'Reduced halves the direct contributions of recent performance and momentum. Long-term development stays on.'],
+ ['Form swings',[0,1],['Off','On'],'Each unit has a 15% chance of a temporary boost or slump per four-week block. Playoffs start a new block.'],
+ ['Unit consistency',[0,1],['Uniform','Varies by unit'],'When unit variability is enabled, some units are steadier than others for the season.'],
+ ['QB execution',[.75,1,1.5,2.5],['Steadier','Standard','Variable','Very variable'],'Changes game-to-game QB form, not skill grades.'],
+ ['Coach execution',[.75,1,1.5,2.5],['Steadier','Standard','Variable','Very variable'],'Scales the random part of coaching adjustments, not expertise.']
+]
+const options720=m=>controls720.map((c,i)=>m[i+1]??(i>=5?1:0))
+function mode720(m){
+ if(Number.isInteger(m))return modes720[m]||modes720[0]
+ if(!Array.isArray(m)||!controls720.every((c,i)=>c[1].includes(m[i])))return modes720[0]
+ return modes720.find(x=>options720(x).every((v,i)=>v===m[i]))||['Custom',...m]
+}
+function boundary720(e,y){
+ const b=e.environment720,t=b?.trial
+ if(!t||y<t.start)return
+ if(y>=t.end){b.active=t.old;(b.history??=[]).push({...t,status:'Expired',until:t.end});delete b.trial}
+ else b.active=t.mode
+}
+function review720(t){
+ const a=publicHealth20(),rows=a.map((r,i)=>healthSeason20(r,a[i-1]?.season===r.season-1?a[i-1]:null)).filter(Boolean)
+ const pre=rows.filter(r=>r.season<t.start).slice(-3),after=rows.filter(r=>r.season>=t.start&&r.season<(t.until??t.end))
+ const fmt=(z,k)=>{const v=healthAverage20(z,k);return v==null?'—':k==='newPlay'?v.toFixed(1):(v*100).toFixed(1)+'%'}
+ return '<div class="review720"><div><span>Season averages</span><b>Before ('+pre.length+')</b><b>Trial ('+after.length+')</b></div>'+[['newPlay','New playoff clubs'],['close','One-score games'],['large','21+ pt wins']].map(([k,l])=>'<div><span>'+l+'</span><b>'+fmt(pre,k)+'</b><b>'+fmt(after,k)+'</b></div>').join('')+'</div><small>Completed seasons only. Other policies and personnel changes can affect results.</small>'
+}
+function act720(action){
+ if(pending)return
+ const e=engine700(),b=e.environment720||{active:0},t=b.trial,y=s.season,done=publicHealth20().some(r=>r.season===y)
+ if(action==='start'||action==='queue'){
+ if(t||action==='start'&&(s.phase!=='regular'||s.week!==0||s.results.length))return
+ const mode=controls720.map((c,i)=>Number(document.getElementById('opt720'+i).value))
+ if(!mode[0])mode[4]=0
+ if(mode.every((v,i)=>v===options720(mode720(b.active))[i]))return
+ const start=y+Number(action==='queue')
+ if(!confirm('Start '+mode720(mode)[0]+' for Seasons '+start+'–'+(start+2)+'? Your previous environment returns in Season '+(start+3)+' unless you keep or extend the trial. Other policies are unchanged.'))return
+ b.trial={start,end:start+3,old:b.active??0,mode}
+ boundary720(e,y)
+ }else if(t){
+ if(y<t.start){if(action!=='cancel')return;delete b.trial}
+ else if(action==='extend'){if(!confirm('Extend the trial through Season '+t.end+'?'))return;t.end++}
+ else if(action==='keep'||action==='end'){
+ const restore=action==='end'
+ if(!confirm(restore?'Restore '+mode720(t.old)[0]+' from the next unsimulated game? Results and development stay as recorded.':'Keep this environment until you choose a new one?'))return
+ if(restore)b.active=t.old
+ ;(b.history??=[]).push({...t,status:restore?'Ended':'Retained',until:y+Number(done),week:s.week,closed:y})
+ delete b.trial
+ }else return
+ }else return
+ e.environment720=b;save();render()
+}
+function refresh720(index){
+ const preset=document.getElementById('preset720'),selects=controls720.map((_,i)=>document.getElementById('opt720'+i))
+ if(index>=0)options720(mode720(index)).forEach((v,i)=>selects[i].value=v)
+ selects[4].disabled=+selects[0].value===0
+ if(selects[4].disabled)selects[4].value=0
+ const v=selects.map(x=>+x.value),m=mode720(v)
+ preset.value=modes720.indexOf(m)
+ document.getElementById('desc720').textContent=desc720(m)
+ const same=options720(mode720(engine700().environment720?.active)).every((n,i)=>n===v[i])
+ document.querySelectorAll('.env720 .start720').forEach(el=>el.disabled=pending||same)
+}
+function desc720(m){
+ const a=options720(m)
+ return [a[0]?controls720[0][2][controls720[0][1].indexOf(a[0])]+' unit swings':'Classic unit play',a[1]?'added game-day luck':'no added luck',a[2]?'reduced carryover':'standard carryover',a[3]?'four-week form swings':'',a[4]?'unit-specific consistency':'',a[5]!==1?'QB form ×'+a[5]:'',a[6]!==1?'coach variance ×'+a[6]:''].filter(Boolean).join(' · ')
+}
+function panel720(){
+ const e=engine700(),b=e.environment720||{},t=b.trial,y=s.season,m=mode720(b.active),values=options720(m),queued=t&&y<t.start
+ const btn=(id,text,off=false)=>'<button type="button" class="'+(off?'start720':'')+'" onclick="act720(\''+id+'\')" '+(pending||off?'disabled':'')+'>'+text+'</button>'
+ let h='<section class="env720"><small>COMPETITIVE ENVIRONMENT · ACTIVE</small><h3>'+m[0]+'</h3><p>'+desc720(m)+'</p>'
+ if(pending)h+='<p>Finish revealing games to manage trials.</p>'
+ if(e.trial24||e.next)h+='<p>Your football policy runs separately. Changing both makes their effects harder to isolate.</p>'
+ if(t){
+ h+='<b>'+(queued?'Queued':'Trial')+' · S'+t.start+'–S'+(t.end-1)+'</b>'
+ if(queued)h+='<p>'+mode720(t.mode)[0]+' · '+desc720(mode720(t.mode))+'</p>'+btn('cancel','Withdraw trial')
+ else h+=review720(t)+'<p>Returns to '+mode720(t.old)[0]+' in Season '+t.end+'.</p><div class="actions720">'+btn('keep','Keep policy')+btn('extend','Extend a year')+btn('end','End now')+'</div>'
+ }else{
+ h+='<details class="fold72"><summary>Try a different environment</summary><select aria-label="Environment preset" id="preset720" onchange="refresh720(Number(this.value))">'+[...modes720,['Custom']].map((x,i)=>'<option value="'+(i===modes720.length?-1:i)+'" '+(m[0]===x[0]?'selected':'')+(i===modes720.length?' disabled':'')+'>'+x[0]+'</option>').join('')+'</select><p id="desc720">'+desc720(m)+'</p><details class="fold72"><summary>Customize settings</summary>'+controls720.map(([label,opts,names,help],i)=>'<label>'+label+'<select id="opt720'+i+'" onchange="refresh720(-1)" '+(i===4&&!values[0]?'disabled':'')+'>'+opts.map((v,j)=>'<option value="'+v+'" '+(v===values[i]?'selected':'')+'>'+names[j]+'</option>').join('')+'</select></label><small>'+help+'</small>').join('')+'</details><p>Three seasons. Keep, extend or end early. No changes to completed games.</p>'+(s.phase==='regular'&&!s.results.length&&!s.week?btn('start','Start this season',true):'')+btn('queue','Queue for Season '+(y+1),true)+'</details>'
+ }
+ if(b.history?.length)h+=fold72('Environment history · '+b.history.length,b.history.slice().reverse().map(x=>'<details class="fold72"><summary>S'+x.start+' · '+mode720(x.mode)[0]+' · '+x.status+'</summary><p>'+desc720(mode720(x.mode))+'</p>'+review720(x)+'</details>').join(''))
+ return h+'</section>'
+}
+
+const modes720=[
+ ['Classic',0,0,0,0,0],
+ ['Moderate',.0465,0,0,0,0],
+ ['Any Given Sunday',.062,0,0,0,0],
+ ['High variance',.0775,0,0,0,0],
+ ['Unit consistency',.062,0,0,0,1],
+ ['Reduced carryover',.062,0,1,0,0],
+ ['Wild cards',.062,.032,0,0,0],
+ ['Form swings',.062,0,0,1,0],
+ ['Open field',.062,.032,1,0,0]
+]
+function variation720(e,state,id,post,mode){
+ const [,u,luck,,runs,identity]=mode,year=state.season,round=post?state.phase:state.week
+ if(!u&&!luck&&!runs)return [0,0,0]
+ const rnd=tag=>engineNoise700(e,'study:'+year+':'+id+':'+tag)
+ const block=post?'playoffs':Math.floor((state.week-1)/4)
+ return ['off','def'].map(k=>{
+ const stability=identity?1+.35*engineClamp700(rnd(k+'profile'),-1,1):1
+ const event=runs&&random660(e.seed+':form720:'+id+':'+k+':'+year+':'+block)<.15?.055*engineClamp700(rnd(k+'run'+block),-1.5,1.5):0
+ return u*stability*rnd(k+round)+event
+ }).concat(luck*rnd('random'+round))
+}
 simulate6510=function(a,b,post){
  if(!engineActive700())return legacySim700(a,b,post);
  const e=engine700(),cfg=e.settings;if(Object.values(cfg).every(x=>x===0))return legacySim700(a,b,post);
+ const mode=mode720(e.environment720?.active),vari=[a,b].map(id=>variation720(e,s,id,post,mode));
  const x=team(a),y=team(b),k=Math.min(1,Math.max(0,(s.week-1)/s.games)),w=post?.70:.50*k*k,base=effective38(x)-effective38(y),q=quality6510(x,post)-quality6510(y,post);
  const momentum=t=>{const recent=s.results.filter(g=>!g.post&&g.week<s.week&&(g.a===t.id||g.b===t.id)).slice(-6);let sum=0,weight=0;for(let i=0;i<recent.length;i++){const g=recent[i],p=g.box6510?.pulseExpectation20;if(!Number.isFinite(p))continue;const expected=g.a===t.id?p:1-p,w=1+i*.25;sum+=w*((g.w===t.id?1:0)-expected);weight+=w;}return cfg.momentum*(.016*Math.sign(t.st||0)*Math.pow(Math.min(8,Math.abs(t.st||0))/8,1.6)+(weight?.052*sum/weight:0));};
- const leverage=(1-.48*cfg.specialization),rawP=.5+((1-w)*base*leverage+w*q*4*(1-.56*cfg.specialization)+(post?0:spark623(x)-spark623(y)))*(s.impact??5)*.030+((x.morale||0)-(y.morale||0))*.012+venue6510(a,b,post)*(post?.05:.035)+utilization669(s,a)-utilization669(s,b)+momentum(x)-momentum(y),p=feedbackProbability20(rawP);
+ const leverage=(1-.48*cfg.specialization),rawP=.5+((1-w)*base*leverage+w*q*(mode[3]?2:4)*(1-.56*cfg.specialization)+(post?0:spark623(x)-spark623(y)))*(s.impact??5)*.030+((x.morale||0)-(y.morale||0))*.012+venue6510(a,b,post)*(post?.05:.035)+utilization669(s,a)-utilization669(s,b)+(momentum(x)-momentum(y))*(mode[3]?.5:1),p=feedbackProbability20(rawP);
  for(const id of [a,b]){const cid=s.career620?.active?.[id];if(cid!=null)coach660(football660(s),cid);}
  const chemistry=[chemistry29(e,s,a),chemistry29(e,s,b)],chemUnit=id=>chemistryEffect29(e,chemistry[id===a?0:1]);
  const unit=id=>{const u=e.clubs[id],qb=e.people[u.qb],c0=engineCoach700(s,id,0),c1=engineCoach700(s,id,1),old=football660(s).units[id]?.cap||[0,0],coachPolicy=1+.1*modifier670('coach',s);
@@ -5716,7 +5863,7 @@ simulate6510=function(a,b,post){
  const traits=orient(ex.map(z=>Object.fromEntries(Object.entries(e.people[z.qb].skills63).map(([k,v])=>[k,1.3*v]))));const simulate=(seed,f,track=false)=>{const pr=feedbackProbability20(rawP-(f?.p||0));
   const u=feedbackUnits20(rawUnits.map((v,i)=>v-(['qbExecution','coachAdjust','teamExecution'].includes(f?.key)?0:(f?.u?.[i]||0))+(f?.key==='qbExecution'&&f.side===i?0:ex[i].qbForm)));
   const readiness=f?.key==='teamExecution'?[0,0]:teamReadiness;
-  const adjustedUnits=u.map((v,i)=>engineClamp700(v+readiness[i]-readiness[1-i]*.55,-.15,.15));
+  const adjustedUnits=u.map((v,i)=>engineClamp700(v+readiness[i]-readiness[1-i]*.55+vari[i][0]-vari[1-i][1]+vari[i][2],-.15,.15));
   const g=drive20(orientation===1?pr:1-pr,orientation===1?style(x):style(y),orientation===1?style(y):style(x),rng6510(seed),1,orient(adjustedUnits),{profiles:cfg.quarterback?traits:null,k:f?.key==="quarterback"?0:cfg.quarterback,seed,stage:s.phase,lines:track&&cfg.quarterback?orient(ex.map(z=>line63(z.qb))):null,compress,lateFG:.035,adjust:orient(ex.map((z,i)=>f?.key==='coachAdjust'&&f.side===i?0:z.adjust))});
   if(orientation===-1){g.qb63?.reverse();for(const key of ['s','td','fg','to','lead','adjusted'])g[key].reverse();g.q=g.q.slice(4).concat(g.q.slice(0,4));if(g.ot>=0)g.ot=1-g.ot;}return g;
  };
@@ -5731,7 +5878,7 @@ simulate6510=function(a,b,post){
   {key:'teamExecution',p:0,u:teamReadiness},
   {key:'venue',p:venue6510(a,b,post)*(post?.05:.035),u:[0,0]},
   {key:'morale',p:((x.morale||0)-(y.morale||0))*.012,u:[0,0]},
-  {key:'momentum',p:momentum(x)-momentum(y),u:[0,0]},
+  {key:'momentum',p:(momentum(x)-momentum(y))*(mode[3]?.5:1),u:[0,0]},
   {key:'units',p:0,u:[rawUnits[0]-qbUnit(a)-chemUnit(a)-coachUnit(a,0)+coachUnit(b,1),rawUnits[1]-qbUnit(b)-chemUnit(b)-coachUnit(b,0)+coachUnit(a,1)]}
  ];
  const replay=(seed,f)=>simulate(seed,f).s.reduce((a,b)=>a-b);
@@ -6526,11 +6673,97 @@ document.head.append(Object.assign(document.createElement('style'),{textContent:
 `}));
 // 2.0 experience correction: one information architecture, with contextual analytical views.
 // The simulation and persisted state are intentionally unchanged.
+let sort714='',asc714=false
+const fields714=['played','remaining','full','victory'],labels714=['Played','Left','Full','SOV'],fmt714=v=>v==null?'—':(v*100).toFixed(1)+'%'
+function data714(gs){
+ const reg=gs.filter(g=>!g.post),week=Math.max(0,...reg.map(g=>g.week)),mix=Math.min(1,week/8)
+ const prior=s.teams.map(t=>t.history.find(h=>h.season===s.season-1)),structured=s.structuredSchedule6638?.season===s.season&&s.structuredSchedule6638.version===1
+ const by=s.teams.map(t=>reg.filter(g=>g.a===t.id||g.b===t.id))
+ const avg=a=>a.length?a.reduce((v,x)=>v+x.rate,0)/a.length:null
+ const rows=s.teams.map(t=>{
+ const id=t.id,own=by[id],games=[],ds=new Map()
+ for(const [i,r] of (s.schedule||[]).entries()){
+ const pair=r.find(([a,b])=>a===id||b===id);if(!pair)continue
+ const oid=pair[0]===id?pair[1]:pair[0],o=team(oid),h=prior[oid],list=by[oid].filter(g=>g.a!==id&&g.b!==id),w=list.filter(g=>g.w===oid).length
+ const old=h&&h.wins+h.losses?h.wins/(h.wins+h.losses):null,now=list.length?w/list.length:null
+ const rate=now==null?old??.5:old==null?now:old*(1-mix)+now*mix
+ const g=own.find(g=>g.week===i+1&&(g.a===oid||g.b===oid))
+ games.push({week:i+1,o,g,h,rate,w,n:list.length,home:structured?pair[0]===id:null})
+ ds.set(o.d,(ds.get(o.d)||0)+1)
+ }
+ const blocks=[...ds].filter(([d,n])=>d!==t.d&&n===4).map(([d])=>d).sort((a,b)=>a-b)
+ const extra=games.filter(x=>ds.get(x.o.d)===1),regular=structured&&blocks.length===2&&ds.get(t.d)===6&&extra.length===games.length-14
+ const peers=s.teams.filter(z=>z.d===t.d).map(z=>z.id)
+ let place=regular&&peers.every(k=>prior[k])?peers.sort((a,b)=>{const x=prior[a],y=prior[b];return +!!y.div-(+!!x.div)||y.wins/(y.wins+y.losses)-x.wins/(x.wins+x.losses)||(s.order||[]).indexOf(a)-(s.order||[]).indexOf(b)||a-b}).indexOf(id)+1:0
+ // Once the order is replaced at playoff seeding, use the actual same-place matchups to resolve tied records.
+ if(place&&s.phase!=='regular'){
+ let possible=[1,2,3,4]
+ for(const club of [t,...extra.map(x=>x.o)]){
+ const h=prior[club.id],division=s.teams.filter(z=>z.d===club.d).map(z=>prior[z.id])
+ if(!h||division.some(z=>!z))continue
+ const score=z=>z.div?2:z.wins/(z.wins+z.losses)
+ possible=possible.filter(n=>n>division.filter(z=>score(z)>score(h)).length&&n<=division.filter(z=>score(z)>=score(h)).length)
+ }
+ place=possible.length===1?possible[0]:0
+ }
+ const played=games.filter(x=>x.g),left=games.filter(x=>!x.g),victories=played.filter(x=>x.g.w===id)
+ return {id,t,games,blocks,regular,place,extra,played:avg(played),remaining:avg(left),full:avg(games),victory:avg(victories),n:played.length,w:victories.length,mix,rank:{},left:left.length,prior:prior[id]}
+ })
+ for(const r of rows)for(const k of fields714)r.rank[k]=r[k]==null?null:1+rows.filter(x=>x[k]!=null&&x[k]>r[k]+1e-10).length
+ return rows
+}
+const last714=t=>esc(t.name.split(' ').at(-1)),place714=r=>r.place?['','1st','2nd','3rd','Last'][r.place]+'-place schedule':'Schedule'
+function explain714(r){
+ return '<details class="help714"><summary>How the rankings work</summary><p>Each game counts once. Opponent strength blends last season’s win rate with this season’s, adding 12.5 percentage points of weight each week through Week 8. Current records exclude every game against the team being assessed. If only one season is available, it counts in full. With neither, we use .500.</p><p>Played and Left cover completed and remaining regular-season games. Full covers both. Strength of victory (SOV) measures opponents beaten. Equal rates share a rank. A dash means no games in that group.</p></details>'
+}
+function breakdown714(r){
+ let h='<div class="sheet714"><strong>'+esc(groups[r.t.d])+' · '+place714(r)+'</strong>'
+ if(r.regular){
+ h+='<p>6 division games · 4 each against the '+r.blocks.map(d=>groups[d]).join(' and ')+'.</p>'
+ const all=r.extra.every(x=>x.h)
+ h+='<p>'+(r.place?'Same-place opponents':'Other opponents')+': '+r.extra.map(x=>last714(x.o)+(x.h?' ('+x.h.wins+'–'+x.h.losses+')':'')).join(', ')+(all?' · '+r.extra.reduce((n,x)=>n+x.h.wins,0)+' wins last season':'')+'</p>'
+ }
+  if(r.regular&&r.place&&r.extra.every(x=>x.h)){
+ const mine=r.extra.reduce((v,x)=>v+x.h.wins,0)
+ const peers=s.teams.filter(t=>t.d===r.t.d&&t.id!==r.id).map(t=>{
+ const opp=s.schedule.flatMap(rd=>rd.filter(p=>p.includes(t.id)).map(p=>team(p[0]===t.id?p[1]:p[0]))).filter(z=>z.d!==t.d&&!r.blocks.includes(z.d))
+ const records=opp.map(o=>o.history.find(h=>h.season===s.season-1))
+ return {t,total:records.length===r.extra.length&&records.every(Boolean)?records.reduce((a,x)=>a+x.wins,0):null}
+ }).filter(x=>x.total!=null).sort((a,b)=>Math.abs(b.total-mine)-Math.abs(a.total-mine))
+ const other=peers[0]
+ if(other&&Math.abs(other.total-mine)>=4)h+='<p>That’s '+Math.abs(other.total-mine)+(mine>other.total?' more':' fewer')+' wins than the placement opponents drawn by the '+last714(other.t)+' ('+other.total+').</p>'
+ }
+ if(r.n>=4&&r.left>=3&&Math.abs(r.remaining-r.played)>=.09)h+='<p><b>The remaining schedule is '+(r.remaining>r.played?'tougher':'easier')+'.</b> Opponent strength goes from '+fmt714(r.played)+' to '+fmt714(r.remaining)+'.</p>'
+ h+='<div class="metrics714">'+fields714.map((k,i)=>'<span>'+labels714[i]+'<b>'+(r.rank[k]?'#'+r.rank[k]:'—')+'</b>'+fmt714(r[k])+'</span>').join('')+'</div>'
+ h+='<small>Opponent records exclude games against the '+last714(r.t)+'.</small><div class="line714"><span>Wk</span><span>Opponent</span><span>Record</span><span>Result</span></div>'
+ for(const x of r.games){const g=x.g,win=g?.w===r.id
+ h+='<div class="line714"><span>'+x.week+'</span><span>'+(x.home===false?'@ ':'')+last714(x.o)+(r.regular&&r.extra.includes(x)?' *':'')+'</span><span>'+(x.n?x.w+'–'+(x.n-x.w):'—')+'</span><span class="'+(g?win?'easy714':'hard714':'')+'">'+(g?(win?'W ':'L ')+(Number.isFinite(g.ws)?(win?g.ws:g.ls)+'–'+(win?g.ls:g.ws):''):'—')+'</span></div>'}
+ return h+(r.regular?'<small>* '+(r.place?'Same-place matchup':'Other matchup')+' · @ Away</small>':'')+explain714(r)+'</div>'
+}
+function table714(){
+ const rows=data714(publicGames55()),r=rows[0],key=sort714||(r.left?'remaining':'full')
+ function button(k,l){return '<button aria-pressed="'+(key===k)+'" onclick="sortSchedule714(this,\''+k+'\')">'+l+(key===k?(asc714?'↑':'↓'):'')+'</button>'}
+ const rotations=rows.filter((x,i)=>x.regular&&rows.findIndex(y=>y.t.d===x.t.d)===i)
+ const val=x=>key==='record'?x.n?x.w/x.n:null:x[key]
+ const sorted=rows.slice().sort((a,b)=>val(a)==null?(val(b)==null?a.id-b.id:1):val(b)==null?-1:(asc714?1:-1)*(val(a)-val(b))||a.id-b.id)
+ return '<div class="sos714"><h3>Strength of schedule</h3><small>#1 = hardest · '+(r.prior?Math.round(r.mix*1000)/10+'% this season · '+Math.round((1-r.mix)*1000)/10+'% last season':'Current records · .500 until available')+'</small>'+
+ (rotations.length?'<details class="rot714"><summary>Division rotations</summary>'+rotations.map(x=>'<div><b>'+groups[x.t.d]+'</b>'+x.blocks.map(d=>'<span>'+groups[d]+'</span>').join('')+'</div>').join('')+'<small>Each division faces all four teams in both groups. Placement games are marked * in team schedules.</small></details>':'')+
+ '<div class="grid714"><span>Team</span>'+button('record','W–L')+fields714.map((k,i)=>button(k,labels714[i])).join('')+'</div>'+
+ sorted.map(x=>'<details><summary class="grid714" aria-label="'+esc(x.t.name)+' schedule, '+x.w+' wins, '+(x.n-x.w)+' losses"><span>'+logo(x.t)+esc(ab6310(x.t))+'</span><span>'+x.w+'–'+(x.n-x.w)+'</span>'+fields714.map(k=>{let n=x.rank[k];return '<span class="'+(n&&n<=5?(k==='victory'?'easy714':'hard714'):n>=28&&k!=='victory'?'easy714':'')+'">'+(n||'—')+'</span>'}).join('')+'</summary>'+breakdown714(x)+'</details>').join('')+'</div>'
+}
+function sortSchedule714(el,k){const old=el.getAttribute('aria-pressed')==='true';asc714=old?!asc714:false;sort714=k;el.closest('.sos714').outerHTML=table714()}
+function tape714(ids,prior){
+ const rows=data714(prior),k=ids.every(i=>rows[i].n)?'played':'full'
+ return '<details class="vs714"><summary>'+compare6523(...ids.map(i=>rows[i].rank[k]?'#'+rows[i].rank[k]:'—'),k==='played'?'Played SOS':'Full SOS',-1,ids)+'</summary>'+ids.map(i=>'<details><summary>'+nm(i)+' · '+fmt714(rows[i][k])+'</summary>'+breakdown714(rows[i])+'</details>').join('')+'</details>'
+}
+const overview714=overview6412
+overview6412=function(t){const r=data714(publicGames55())[t.id];return '<details class="sched714"><summary>Season '+s.season+' · '+place714(r)+'</summary>'+breakdown714(r)+'</details>'+overview714(t)}
+
 let standView21='table';
-function standTab21(key){if(!['table','field','expectations','performance','awards'].includes(key)||standView21===key)return;scrollNow23(0);standView21=key;render();scrollNow23(0)}
+function standTab21(key){if(!['table','field','expectations','performance','schedule','awards'].includes(key)||standView21===key)return;scrollNow23(0);standView21=key;render();scrollNow23(0)}
 function openStand21(key){standView21=key;navigate40('Standings')}
-function standHeader21(){return '<div class="viewhead21"><small>SEASON '+s.season+'</small><div class="heading615"><h2>Standings</h2><button type="button" aria-pressed="'+(standView21==='awards')+'" onclick="toggle615('+(standView21!=='awards')+')">'+(standView21==='awards'?'‹ Back':'Award races ›')+'</button></div><div class="switch21" role="group" aria-label="Standings view">'+[['table','Table'],['field','Landscape'],['expectations','Expectations'],['performance','Performance']].map(([k,l])=>'<button aria-pressed="'+(standView21===k)+'" onclick="standTab21(\''+k+'\')">'+l+'</button>').join('')+'</div></div>'}
-function standAnalysis21(){if(standView21==='awards')return races615();const gs=homeGames6617(),reg=gs.filter(g=>!g.post),rows=insightRows6634(reg);
+function standHeader21(){return '<div class="viewhead21"><small>SEASON '+s.season+'</small><div class="heading615"><h2>Standings</h2><button type="button" aria-pressed="'+(standView21==='awards')+'" onclick="toggle615('+(standView21!=='awards')+')">'+(standView21==='awards'?'‹ Back':'Award races ›')+'</button></div><div class="switch21" role="group" aria-label="Standings view">'+[['table','Table'],['field','Landscape'],['expectations','Outlook'],['performance','Stats'],['schedule','Schedule']].map(([k,l])=>'<button aria-pressed="'+(standView21===k)+'" onclick="standTab21(\''+k+'\')">'+l+'</button>').join('')+'</div></div>'}
+function standAnalysis21(){if(standView21==='schedule')return table714();if(standView21==='awards')return races615();const gs=homeGames6617(),reg=gs.filter(g=>!g.post),rows=insightRows6634(reg);
  if(standView21==='field')return seasonLandscape6730(seasonContext6730(gs),gs)+overviewFold20('championship','Championship landscape',gs)+overviewFold20('evolution','Competitive evolution · all franchises',gs);
  if(standView21==='expectations')return expectationsDesk6635(rows);
  return performanceDesk6635(rows)+overviewFold20('pulse','Development and morale · results',gs)+archiveFold6644('Offensive and defensive profiles',competitiveProfiles6735(gs))+archiveFold6644('Strength of schedule and quality of results',credentialsDesk6735(credentials6735(gs)));
@@ -6545,7 +6778,19 @@ navigate40=function(dest){
 };
 let deepHistory21=false;
 function loadHistory21(el){if(!el.open||el.dataset.loaded==='1')return;const body=el.querySelector('.historyDeep21');if(body){body.innerHTML=oldHistory6734();el.dataset.loaded='1';deepHistory21=true}}
-function historyRoom21(){const ys=[...new Set(s.teams.flatMap(t=>history635(t,s.season).map(h=>h.season)))].sort((a,b)=>b-a);if(!ys.length)return '<p>No completed seasons yet.</p>'+oldHistory6734();const y=ys.includes(narrativeYear6734)?narrativeYear6734:ys[0],d=seasonNarrative6734(y);return '<div class="historySeason21"><label for="historyYear21">Season archive</label><select id="historyYear21" onchange="narrativeYear6734=Number(this.value);render()">'+ys.map(z=>'<option value="'+z+'"'+(z===y?' selected':'')+'>Season '+z+'</option>').join('')+'</select>'+trophy65(y===s.season?publicBallot65():s.engine700?.annual?.find(a=>a.season===y)?.mvp65)+narrativeDesk6734(d,'The season in retrospect',5)+archiveFold6644('The balance of power',balance6734(d))+'</div><details class="quiet21" ontoggle="loadHistory21(this)" '+(deepHistory21?'open data-loaded="1"':'')+'><summary>Explore historical records, eras and championships</summary><div class="historyDeep21">'+(deepHistory21?oldHistory6734():'')+'</div></details>'}
+function final713(v){
+ const {y,champ:w,r}=v,gs=y===s.season?publicGames55():s.rivalryHistory573?.[y]||[]
+ const g=gs.find(x=>x.post&&x.stage==='super'&&x.w===w.id)
+ const l=r.find(x=>x.id!==w.id&&x.conf)||r.find(x=>x.id===g?.l)
+ const scored=l&&g?.l===l.id&&Number.isInteger(g.ws)&&Number.isInteger(g.ls)&&g.ws>g.ls&&g.ls>=0
+ const line=(t,won)=>!t?'':`<button type="button" onclick="openTeam51(${t.id})" aria-label="${won?'Champion':'Runner-up'}: ${esc(t.name)}, ${t.wins} wins, ${t.losses} losses${scored?', '+(won?g.ws:g.ls)+' points':''}"><span>${logo(team(t.id))}</span><span>${esc(t.name)} <small>${t.wins}–${t.losses}</small></span><b>${scored?(won?g.ws:g.ls):''}</b></button>`
+ return '<section class="sb713"><div>Season '+y+'<span>'+(scored?'Final':'Score not recorded')+'</span></div>'+line(w,true)+line(l,false)+'</section>'
+}
+function bowls713(a,legacy=false){
+ if(!a.length)return '<p>No Super Bowl results yet.</p>'
+ return '<details class="'+(legacy?'fold72':'quiet21')+'"><summary>Super Bowl results · '+a.length+'</summary>'+a.slice().reverse().map(final713).join('')+'</details>'
+}
+function historyRoom21(){const finals=deskHistory72(),list=bowls713(finals);const ys=[...new Set(s.teams.flatMap(t=>history635(t,s.season).map(h=>h.season)))].sort((a,b)=>b-a);if(!ys.length)return list+oldHistory6734();const y=ys.includes(narrativeYear6734)?narrativeYear6734:ys[0],d=seasonNarrative6734(y);return list+'<div class="historySeason21"><label for="historyYear21">Season archive</label><select id="historyYear21" onchange="narrativeYear6734=Number(this.value);render()">'+ys.map(z=>'<option value="'+z+'"'+(z===y?' selected':'')+'>Season '+z+'</option>').join('')+'</select>'+finals.filter(v=>v.y===y).map(final713).join('')+trophy65(y===s.season?publicBallot65():s.engine700?.annual?.find(a=>a.season===y)?.mvp65)+narrativeDesk6734(d,'The season in retrospect',5)+archiveFold6644('The balance of power',balance6734(d))+'</div><details class="quiet21" ontoggle="loadHistory21(this)" '+(deepHistory21?'open data-loaded="1"':'')+'><summary>Explore historical records, eras and championships</summary><div class="historyDeep21">'+(deepHistory21?oldHistory6734():'')+'</div></details>'}
 function explore21(){const gs=homeGames6617();
  if(hub636==='leadership'&&coachId6311!=null&&s.career620?.people?.[coachId6311])return '<div class="explore21 coachDetail23"><button class="back23" onclick="backCoach23()">‹ Back</button>'+coachProfile6311(s.career620.people[coachId6311])+'</div>';
  const views={rivalries:['Rivalries',()=>rivalryHQ6636(gs)],leadership:['Leadership',leadership636],history:['League history',historyRoom21],teams:['Team comparisons',()=>credCompare6735(credentials6735(gs))]},entry=views[hub636];
@@ -10169,10 +10414,10 @@ function desk72(){
  let body
  if(deskTab72===0)body=briefDesk72(a,annual)
  if(deskTab72===1)body=healthDesk72(a,annual)
- if(deskTab72===2)body=engineOffice700(true)+fold72('League policies &amp; pilots',pilotRegister673()+policyOffice670())+reviewDesk672()
+ if(deskTab72===2)body=panel720()+engineOffice700(true)+fold72('League policies &amp; pilots',pilotRegister673()+policyOffice670())+reviewDesk672()
  if(deskTab72===3){
  const records=governance48().records
- body=tag72('League history',a.length+' completed seasons')+'<h3>'+new Set(a.map(v=>v.champ.id)).size+' different champions</h3>'+fold72('Championship history',a.slice().reverse().map(v=>club72(v.champ,'S'+v.y+' · '+v.champ.wins+'–'+v.champ.losses)).join('')||'<p>No champion yet.</p>')+fold72('Decision history · '+records.length,records.slice().reverse().map(r=>'<p>S'+r.season+' · '+esc(policies48[r.i]?wording674(policies48[r.i]).title:'League policy')+' — '+esc(r.status)+'</p>').join('')||'<p>No decisions recorded.</p>')+trialArchive24(annual,engine700())+career677()+traditionsReport675()
+ body=tag72('League history',a.length+' completed seasons')+'<h3>'+new Set(a.map(v=>v.champ.id)).size+' different champions</h3>'+bowls713(a,true)+fold72('Decision history · '+records.length,records.slice().reverse().map(r=>'<p>S'+r.season+' · '+esc(policies48[r.i]?wording674(policies48[r.i]).title:'League policy')+' — '+esc(r.status)+'</p>').join('')||'<p>No decisions recorded.</p>')+trialArchive24(annual,engine700())+career677()+traditionsReport675()
  }
  return title+'<div class="body72">'+body+'</div></div>'
 }
